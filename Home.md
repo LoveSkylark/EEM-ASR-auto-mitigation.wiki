@@ -12,17 +12,17 @@ All changes will get logged into a separate log file or they can be emailed.
 
 
 ### Variable need for the script to run:
-event manager environment _email_to noc@example.com
-event manager environment _log_file disk0a:/logs/mitigation.log
-event manager environment _CAM_script AUTO
-event manager environment _cron_entry */2 * * * *
-event manager environment _domainname example.com
-event manager environment _email_from router-1@example.com
-event manager environment _rxload_threshold 4
-event manager environment _interface_descriptor Peering
-event manager environment _mitigation_threshold 2
-event manager directory user policy disk0a:/scripts
-event manager policy tm_cust_activ_miti.tcl username eem persist-time 3600 type user
+* event manager environment _email_to noc@example.com
+* event manager environment _log_file disk0a:/logs/mitigation.log
+* event manager environment _CAM_script AUTO
+* event manager environment _cron_entry */2 * * * *
+* event manager environment _domainname example.com
+* event manager environment _email_from router-1@example.com
+* event manager environment _rxload_threshold 4
+* event manager environment _interface_descriptor Peering
+* event manager environment _mitigation_threshold 2
+* event manager directory user policy disk0a:/scripts
+* event manager policy tm_cust_activ_miti.tcl username eem persist-time 3600 type user
 
 
 
